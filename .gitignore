@@ -1,0 +1,13 @@
+# Salidas que genera el cuaderno en cada ejecución (zonas bronze, processed, gold, reportes, tablero, paquetes)
+BigData_Emergencias_123/
+spark-warehouse/
+metastore_db/
+derby.log
+# Entornos y temporales
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store

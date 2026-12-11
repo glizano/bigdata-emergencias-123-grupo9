@@ -1,0 +1,16 @@
+# Librerías del cuaderno code/Sistema_EndToEnd_Emergencias123_Grupo9.ipynb
+# (Colab ya trae la mayoría; en Databricks no se instala pyspark porque el entorno trae su propio Spark)
+pyspark>=3.5
+pandas>=2.0
+polars>=1.0
+pyarrow>=14
+plotly>=5.20
+kaleido
+ipywidgets>=8
+requests>=2.31
+beautifulsoup4>=4.12
+openpyxl>=3.1
+psutil>=5.9
+matplotlib>=3.8
+prefect>=3,<4
+jupyter
