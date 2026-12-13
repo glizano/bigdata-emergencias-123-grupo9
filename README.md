@@ -60,6 +60,8 @@ Al terminar, el cuaderno deja en `BigData_Emergencias_123/paquetes/` (panel de a
 
 ### Databricks Free Edition (validación de portabilidad)
 
+> **Nota sobre la edición de Databricks:** la guía de la actividad menciona Databricks Community Edition. Esa edición fue retirada en 2025 y Databricks la reemplazó por **Databricks Free Edition** (gratuita, con cómputo *serverless*), que es la que usamos para validar la portabilidad ([documentación de Databricks](https://docs.databricks.com/aws/en/getting-started/ce-migration)).
+
 1. Crear una cuenta en Databricks (Free Edition, cómputo *serverless*) e iniciar sesión.
 2. En *Catalog*, dentro de `workspace > default`, crear el *Volume* `sies123` (el cuaderno también intenta crearlo).
 3. Subir al *Volume* el archivo `data/raw_para_databricks.zip`. Free Edition solo permite salida a internet hacia dominios de confianza, así que el portal de Bogotá normalmente no responde desde allí; el cuaderno lo detecta y usa los archivos del *Volume*.
