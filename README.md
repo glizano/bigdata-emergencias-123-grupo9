@@ -7,6 +7,10 @@ Grupo 9: Valerin Correa Garzón, Gabriel Lizano Alvarado, Alejandro Galvis Pulid
 
 El sistema descarga del portal de datos abiertos de Bogotá **24 meses consecutivos** de llamadas a la Línea 123 (noviembre de 2024 a octubre de 2026), los procesa con **PySpark** en zonas raw, bronze, processed y gold, y alimenta con los cubos de la capa gold el **tablero interactivo** diseñado en la Unidad 4. El mismo cuaderno corre en Google Colab y en Databricks Free Edition.
 
+## Video de la sustentación
+
+[Ver en YouTube](https://youtu.be/OIeWB1uakM0). El mismo video está en `docs/Video_Sustentacion_U5_Grupo9.mp4` y las diapositivas en `docs/Presentacion_U5_Grupo9.pdf`.
+
 ## Arquitectura
 
 ```mermaid
@@ -36,10 +40,12 @@ flowchart TD
 | `README.md` | Este archivo: despliegue, justificación técnica y evidencia de Databricks |
 | `code/Sistema_EndToEnd_Emergencias123_Grupo9.ipynb` | Cuaderno principal, ejecutado (corrida de referencia en Colab). El mismo archivo corre en Databricks |
 | `data/raw_para_databricks.zip` | Zona raw: los 24 CSV mensuales tal como los publica el portal (para el *Volume* de Databricks o como respaldo en Colab) |
-| `docs/` | Reporte final (PDF), diapositivas (PDF), diagrama de arquitectura y captura de la ejecución en Databricks |
+| `data/gold/` | Capa gold de la corrida de referencia: `cubo_dia`, `cubo_hora`, `muestra_edad` y `estadisticas` (Parquet) |
+| `data/reportes/` | Métricas del sistema (`metricas_sistema.xlsx`) y bitácora de la corrida (`sistema_emergencias123.log`) |
+| `docs/` | Reporte final y diapositivas (PDF), video de la sustentación (MP4), vista estática del tablero (HTML), diagrama de arquitectura y captura de la ejecución en Databricks |
 | `requirements.txt` | Librerías de Python para ejecutar el cuaderno fuera de Colab |
 
-El repositorio guarda lo necesario para reproducir el sistema. Las zonas bronze, processed y gold, las métricas, el log y el tablero no se versionan: el cuaderno los genera en cada ejecución dentro de `BigData_Emergencias_123/` (todas las escrituras usan `overwrite`, así que repetir la corrida da los mismos datos) y al final los empaqueta en `BigData_Emergencias_123/paquetes/salidas_corrida.zip`. Las salidas de la corrida de referencia y el video de la sustentación van en el zip entregado en Moodle.
+El repositorio guarda el código, la zona raw, las salidas de la corrida de referencia (capa gold, métricas, bitácora y tablero) y la documentación. Las zonas bronze y processed no se versionan: el cuaderno las genera en cada ejecución dentro de `BigData_Emergencias_123/` (todas las escrituras usan `overwrite`, así que repetir la corrida da los mismos datos) y al final empaqueta las salidas en `BigData_Emergencias_123/paquetes/salidas_corrida.zip`.
 
 Datos: conjunto de llamadas a la Línea 123 del Portal de Datos Abiertos de Bogotá (https://datosabiertos.bogota.gov.co). La zona raw se incluye sin modificaciones, solo para reproducir la corrida.
 

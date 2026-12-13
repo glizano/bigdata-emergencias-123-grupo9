@@ -1,0 +1,124 @@
+2026-12-11 12:49:57 | INFO    | sistema                      | Sistema iniciado en Colab | corrida 20261211_1249
+2026-12-11 12:49:57 | INFO    | Descubrimiento en el portal  | Inicio de la etapa
+2026-12-11 12:50:15 | INFO    | Descubrimiento en el portal  | scraping: 91 recursos encontrados en el portal
+2026-12-11 12:50:26 | INFO    | Descubrimiento en el portal  | API CKAN: 91 recursos encontrados en el portal
+2026-12-11 12:50:26 | WARNING | Descubrimiento en el portal  | Recurso sin mes/año reconocible, se omite: 'LLAMADAS DE URGENCIAS Y EMERGENCIAS LINEA 123 - SALUD'
+2026-12-11 12:50:26 | WARNING | Descubrimiento en el portal  | Recurso sin mes/año reconocible, se omite: 'LLAMADAS DE URGENCIAS Y EMERGENCIAS LINEA 123 - SALUD'
+2026-12-11 12:50:26 | INFO    | Descubrimiento en el portal  | Meses con archivo CSV en el portal: 88 (de 2019-07 a 2026-10)
+2026-12-11 12:50:26 | INFO    | Descubrimiento en el portal  | Fin de la etapa (OK) en 28.57 s
+2026-12-11 12:50:26 | INFO    | Descarga y validación (raw)  | Inicio de la etapa
+2026-12-11 12:50:26 | INFO    | Descarga y validación (raw)  | Ventana candidata: 2024-11 a 2026-10 (24 meses por descargar o validar)
+2026-12-11 12:50:41 | INFO    | Descarga y validación (raw)  | 2026-10: descargado 1.06 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/348c4abb-20d9-4030-9761-160a9889dcfb/download/llamada123_octubre.csv
+2026-12-11 12:50:41 | INFO    | Descarga y validación (raw)  | 2026-10: válido | 9,422 filas | utf-8-sig | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:50:54 | INFO    | Descarga y validación (raw)  | 2026-09: descargado 1.05 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/39f0e478-08f0-405c-b807-8015e07baec1/download/llamadaslinea123.csv
+2026-12-11 12:50:54 | INFO    | Descarga y validación (raw)  | 2026-09: válido | 9,265 filas | utf-8-sig | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:51:09 | INFO    | Descarga y validación (raw)  | 2026-08: descargado 1.04 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/a79acb9e-57ae-4e6c-bc15-3a8687330b1f/download/llamadaslinea123agosto2026.csv
+2026-12-11 12:51:09 | INFO    | Descarga y validación (raw)  | 2026-08: válido | 9,204 filas | utf-8-sig | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:51:20 | INFO    | Descarga y validación (raw)  | 2026-07: descargado 1.01 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/e2b98357-3305-4058-a113-982490ab6b7e/download/llamadas123_julio_2026.csv
+2026-12-11 12:51:20 | INFO    | Descarga y validación (raw)  | 2026-07: válido | 8,965 filas | utf-8-sig | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:51:32 | INFO    | Descarga y validación (raw)  | 2026-06: descargado 0.97 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/04a15ba0-0ef4-4279-bbca-15a253d118c9/download/llamadas123.csv
+2026-12-11 12:51:32 | INFO    | Descarga y validación (raw)  | 2026-06: válido | 9,206 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:51:43 | INFO    | Descarga y validación (raw)  | 2026-05: descargado 0.98 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/1cc2aefb-0fc6-4962-8eed-1b1d76349dc4/download/llamadas123.csv
+2026-12-11 12:51:44 | INFO    | Descarga y validación (raw)  | 2026-05: válido | 9,281 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:51:53 | INFO    | Descarga y validación (raw)  | 2026-04: descargado 0.99 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/af4ea695-bbfc-4d0a-be2c-7c061ef72c92/download/linea123_abril_2026.csv
+2026-12-11 12:51:54 | INFO    | Descarga y validación (raw)  | 2026-04: válido | 9,310 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:52:03 | INFO    | Descarga y validación (raw)  | 2026-03: descargado 1.01 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/0064be65-89eb-4fbc-bcb3-438f8dba0a0c/download/llamasdaslinea123.csv
+2026-12-11 12:52:04 | INFO    | Descarga y validación (raw)  | 2026-03: válido | 9,862 filas | cp1252 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:52:12 | INFO    | Descarga y validación (raw)  | 2026-02: descargado 1.00 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/23e406bd-0bc5-401a-8e62-576c0991c6fd/download/llamadas_123_febrero_2026.csv
+2026-12-11 12:52:13 | INFO    | Descarga y validación (raw)  | 2026-02: válido | 8,963 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:52:23 | INFO    | Descarga y validación (raw)  | 2026-01: descargado 1.07 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/7fe6ef19-cd32-4050-b354-6871fb38d65a/download/llamadas123_enero2026.csv
+2026-12-11 12:52:24 | INFO    | Descarga y validación (raw)  | 2026-01: válido | 9,450 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:52:36 | INFO    | Descarga y validación (raw)  | 2025-12: descargado 1.16 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/ec265b8a-33dd-4116-8a48-6f719443aee5/download/llamadas_123_ene_2026.csv
+2026-12-11 12:52:36 | INFO    | Descarga y validación (raw)  | 2025-12: válido | 10,400 filas | mac_roman | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:52:50 | INFO    | Descarga y validación (raw)  | 2025-11: descargado 1.22 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/10a8de48-7aab-471e-98ce-4a502d7ee9ca/download/llamadas123noviembre.csv
+2026-12-11 12:52:52 | INFO    | Descarga y validación (raw)  | 2025-11: válido | 10,946 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:53:02 | INFO    | Descarga y validación (raw)  | 2025-10: descargado 1.22 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/9b5c7c88-7176-47fa-b82f-f03c5af26594/download/llamadas123octubre.csv
+2026-12-11 12:53:03 | INFO    | Descarga y validación (raw)  | 2025-10: válido | 11,008 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:53:12 | INFO    | Descarga y validación (raw)  | 2025-09: descargado 1.29 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/8271e353-b9ba-497a-acbc-3c92d3edd52e/download/llamadas_123_sep_2025.csv
+2026-12-11 12:53:12 | INFO    | Descarga y validación (raw)  | 2025-09: válido | 11,433 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:53:21 | INFO    | Descarga y validación (raw)  | 2025-08: descargado 1.16 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/d164dfcc-add8-4f3a-8f55-d10e0ab6bed3/download/llamadas_123_agosto_2025.csv
+2026-12-11 12:53:21 | INFO    | Descarga y validación (raw)  | 2025-08: válido | 10,603 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:53:29 | INFO    | Descarga y validación (raw)  | 2025-07: descargado 1.09 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/fa221f24-593a-4d3c-b697-e2f42ccbb314/download/llamadas123_julio2025.csv
+2026-12-11 12:53:29 | INFO    | Descarga y validación (raw)  | 2025-07: válido | 9,868 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:53:41 | INFO    | Descarga y validación (raw)  | 2025-06: descargado 1.09 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/15b8faf8-60e3-451a-98bc-090b69411698/download/llamadas123_junio2025.csv
+2026-12-11 12:53:42 | INFO    | Descarga y validación (raw)  | 2025-06: válido | 9,766 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:53:51 | INFO    | Descarga y validación (raw)  | 2025-05: descargado 1.20 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/a71dc0c9-6d38-4bcf-964d-7eea5b24aeb1/download/llamadas_123_mayo_2025.csv
+2026-12-11 12:53:52 | INFO    | Descarga y validación (raw)  | 2025-05: válido | 10,703 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:54:01 | INFO    | Descarga y validación (raw)  | 2025-04: descargado 1.20 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/9867ba1a-bd16-41b0-97f1-52156d4fdf32/download/llamadas123_abril2025.csv
+2026-12-11 12:54:01 | INFO    | Descarga y validación (raw)  | 2025-04: válido | 10,706 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:54:11 | INFO    | Descarga y validación (raw)  | 2025-03: descargado 1.30 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/f9e22870-ae80-4a3b-98a7-05e3de90435c/download/llamadas123_marzo.csv
+2026-12-11 12:54:11 | INFO    | Descarga y validación (raw)  | 2025-03: válido | 11,626 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:54:19 | INFO    | Descarga y validación (raw)  | 2025-02: descargado 1.19 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/75bfeee8-abfe-4505-83f4-cdc1cba62fca/download/llamadas_123_febrero_2025.csv
+2026-12-11 12:54:20 | INFO    | Descarga y validación (raw)  | 2025-02: válido | 10,497 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:54:30 | INFO    | Descarga y validación (raw)  | 2025-01: descargado 1.16 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/336e467e-5b37-406b-8d69-6385c2915333/download/datos_abiertos_2025_enero.csv
+2026-12-11 12:54:31 | INFO    | Descarga y validación (raw)  | 2025-01: válido | 10,246 filas | cp850 | sep ';' | fechas convertibles 100.0 % | en el mes 100.0 % | filas mal formadas 0
+2026-12-11 12:54:41 | INFO    | Descarga y validación (raw)  | 2024-12: descargado 1.40 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/de7ecbce-4869-4d97-831b-089f75a3a292/download/llamadas_123_diciembre_2024.csv
+2026-12-11 12:54:41 | INFO    | Descarga y validación (raw)  | 2024-12: válido | 12,035 filas | cp850 | sep ';' | fechas convertibles 99.24 % | en el mes 99.24 % | filas mal formadas 0
+2026-12-11 12:54:49 | INFO    | Descarga y validación (raw)  | 2024-11: descargado 1.12 MB desde https://datosabiertos.bogota.gov.co/dataset/b99881e0-8750-4fa8-af6c-3f30c9e38708/resource/9b049035-2fc7-476a-ada7-e6d2a88902da/download/llamadas_123_noviembre_2024.csv
+2026-12-11 12:54:49 | INFO    | Descarga y validación (raw)  | 2024-11: válido | 11,159 filas | cp850 | sep ';' | fechas convertibles 99.61 % | en el mes 99.6 % | filas mal formadas 0
+2026-12-11 12:54:49 | INFO    | Descarga y validación (raw)  | Ventana final: 2024-11 a 2026-10 (24 meses)
+2026-12-11 12:54:49 | INFO    | Descarga y validación (raw)  | Fin de la etapa (OK) en 263.69 s
+2026-12-11 12:54:49 | INFO    | Estandarización (bronze)     | Inicio de la etapa
+2026-12-11 12:54:50 | INFO    | Estandarización (bronze)     | bronze: 24 meses, 243,924 registros, 5.7 MB (raw 27.0 MB)
+2026-12-11 12:54:50 | INFO    | Estandarización (bronze)     | Fin de la etapa (OK) en 0.93 s
+2026-12-11 12:54:50 | INFO    | Sesión Spark                 | Inicio de la etapa
+2026-12-11 12:55:05 | INFO    | Sesión Spark                 | Spark 4.0.5 | entorno Colab | núcleos 2 | particiones de shuffle 6 (objetivo 6 = 3 x 2 núcleos)
+2026-12-11 12:55:05 | INFO    | Sesión Spark                 | Fin de la etapa (OK) en 14.96 s
+2026-12-11 12:55:08 | INFO    | Lectura bronze (Spark)       | Inicio de la etapa
+2026-12-11 12:55:09 | INFO    | Lectura bronze (Spark)       | Fin de la etapa (OK) en 1.00 s
+2026-12-11 12:55:09 | INFO    | Transformación bronze -> processed | Inicio de la etapa
+2026-12-11 12:55:11 | INFO    | Transformación bronze -> processed | Dimensión 'localidades_por_nombre': 0.0020 MB -> broadcast
+2026-12-11 12:55:11 | INFO    | Transformación bronze -> processed | Dimensión 'localidades': 0.0020 MB -> broadcast
+2026-12-11 12:55:12 | INFO    | Transformación bronze -> processed | Dimensión 'tipos': 0.0090 MB -> broadcast
+2026-12-11 12:55:12 | INFO    | Transformación bronze -> processed | Dimensión 'prioridad': 0.0016 MB -> broadcast
+2026-12-11 12:55:14 | INFO    | Transformación bronze -> processed | 'transformado' en caché (MEMORY_AND_DISK) porque se reutiliza
+2026-12-11 12:56:15 | INFO    | Transformación bronze -> processed | Leídos 243,924 | duplicados exactos 724 | válidos 242,414 | en cuarentena 786
+2026-12-11 12:56:15 | INFO    | Transformación bronze -> processed | Fin de la etapa (OK) en 65.97 s
+2026-12-11 12:56:15 | INFO    | Reglas de calidad            | Inicio de la etapa
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla 'Conservación: válidos + cuarentena + duplicados = leídos': 243,924 de 243,924 (umbral igualdad) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla 'Meses de la ventana con registros válidos': 24 (umbral 24) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla '% en cuarentena': 0.32 (umbral <= 5) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla '% de tipos sin catálogo': 0.03 (umbral <= 1) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla '% con prioridad reconocida': 100.0 (umbral >= 99) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla '% con número de incidente': 100.0 (umbral >= 99) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla '% con edad mayor a 110 años': 0.0 (umbral <= 0.5) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla '% con recepción anterior al despacho': 0.0 (umbral <= 1) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Regla '% sin hora de recepción (informativa)': 49.31 (umbral se reporta) -> OK
+2026-12-11 12:56:18 | INFO    | Reglas de calidad            | Fin de la etapa (OK) en 3.66 s
+2026-12-11 12:56:18 | INFO    | Escritura processed (Parquet) | Inicio de la etapa
+2026-12-11 12:56:32 | INFO    | Escritura processed (Parquet) | processed: 24 archivos Parquet, 5.93 MB (raw 27.0 MB, compresión 4.6x)
+2026-12-11 12:56:32 | INFO    | Escritura processed (Parquet) | Fin de la etapa (OK) en 13.29 s
+2026-12-11 12:56:32 | INFO    | Balance de particiones (skew) | Inicio de la etapa
+2026-12-11 12:56:33 | INFO    | Balance de particiones (skew) | Balance de particiones: 24 meses, 8,951 a 11,906 registros (CV 8.7 %, la mayor es 1.18 veces el promedio)
+2026-12-11 12:56:33 | INFO    | Balance de particiones (skew) | Fin de la etapa (OK) en 1.28 s
+2026-12-11 12:56:33 | INFO    | Capa gold (cubos en Spark)   | Inicio de la etapa
+2026-12-11 12:56:33 | INFO    | Capa gold (cubos en Spark)   | 'base gold' en caché (MEMORY_AND_DISK) porque se reutiliza
+2026-12-11 12:56:54 | INFO    | Capa gold (cubos en Spark)   | gold en 19.1 s | cubo diario 139,738 filas | cubo horario 212,927 | muestra de edad 36,238 | ambos cubos suman 242,414
+2026-12-11 12:56:54 | INFO    | Capa gold (cubos en Spark)   | Fin de la etapa (OK) en 21.44 s
+2026-12-11 12:56:55 | INFO    | Cubos gold -> tablero        | Inicio de la etapa
+2026-12-11 12:56:58 | INFO    | Cubos gold -> tablero        | Cubos cargados en el tablero en 3.53 s: 139,738 + 212,927 filas + muestra de 36,238 (representan 242,414 registros)
+2026-12-11 12:56:58 | INFO    | Cubos gold -> tablero        | Fin de la etapa (OK) en 3.54 s
+2026-12-11 12:57:09 | INFO    | Volúmenes de prueba          | Inicio de la etapa
+2026-12-11 12:57:15 | INFO    | Volúmenes de prueba          | Volumen x1: 242,414 registros, 2.9 MB
+2026-12-11 12:57:20 | INFO    | Volúmenes de prueba          | Volumen x2: 484,828 registros, 5.8 MB
+2026-12-11 12:57:27 | INFO    | Volúmenes de prueba          | Volumen x4: 969,656 registros, 11.7 MB
+2026-12-11 12:57:36 | INFO    | Volúmenes de prueba          | Volumen x8: 1,939,312 registros, 23.7 MB
+2026-12-11 12:57:58 | INFO    | Volúmenes de prueba          | Volumen x16: 3,878,624 registros, 47.6 MB
+2026-12-11 12:57:58 | INFO    | Volúmenes de prueba          | Fin de la etapa (OK) en 49.15 s
+2026-12-11 12:57:58 | INFO    | Medición broadcast vs sort-merge | Inicio de la etapa
+2026-12-11 12:59:21 | INFO    | Medición broadcast vs sort-merge | Fin de la etapa (OK) en 82.49 s
+2026-12-11 12:59:21 | INFO    | Medición de particiones      | Inicio de la etapa
+2026-12-11 13:07:20 | INFO    | Medición de particiones      | Fin de la etapa (OK) en 478.92 s
+2026-12-11 13:07:20 | INFO    | Medición de caché            | Inicio de la etapa
+2026-12-11 13:09:43 | INFO    | Medición de caché            | 'prueba de caché' en caché (MEMORY_AND_DISK) porque se reutiliza
+2026-12-11 13:10:26 | INFO    | Medición de caché            | 'prueba de caché' en caché (MEMORY_AND_DISK) porque se reutiliza
+2026-12-11 13:11:03 | INFO    | Medición de caché            | Fin de la etapa (OK) en 222.60 s
+2026-12-11 13:11:03 | INFO    | Medición de proyección       | Inicio de la etapa
+2026-12-11 13:11:19 | INFO    | Medición de proyección       | Fin de la etapa (OK) en 16.70 s
+2026-12-11 13:11:19 | INFO    | Benchmark y escalabilidad    | Inicio de la etapa
+2026-12-11 13:11:34 | INFO    | Benchmark y escalabilidad    | x1 (242,414 registros): Pandas 0.295 s | Polars 0.267 s | PySpark 0.933 s
+2026-12-11 13:11:52 | INFO    | Benchmark y escalabilidad    | x2 (484,828 registros): Pandas 0.575 s | Polars 0.337 s | PySpark 1.703 s
+2026-12-11 13:12:27 | INFO    | Benchmark y escalabilidad    | x4 (969,656 registros): Pandas 1.449 s | Polars 0.609 s | PySpark 3.154 s
+2026-12-11 13:13:32 | INFO    | Benchmark y escalabilidad    | x8 (1,939,312 registros): Pandas 2.405 s | Polars 1.758 s | PySpark 6.158 s
+2026-12-11 13:15:38 | INFO    | Benchmark y escalabilidad    | x16 (3,878,624 registros): Pandas 5.013 s | Polars 2.937 s | PySpark 12.942 s
+2026-12-11 13:15:38 | INFO    | Benchmark y escalabilidad    | Fin de la etapa (OK) en 258.52 s
