@@ -9,28 +9,25 @@ El sistema descarga del portal de datos abiertos de Bogotá **24 meses consecuti
 
 ## Arquitectura
 
+```mermaid
+flowchart TD
+    P["Portal de datos abiertos de Bogotá"] -->|"descarga con reintentos"| R["<b>raw/</b><br/>CSV original"]
+    R -->|"Pandas: estandarizar"| B["<b>bronze/</b><br/>Parquet UTF-8"]
+    B -->|"PySpark: limpieza, calidad,<br/>broadcast joins"| PR["<b>processed/</b><br/>esquema estrella"]
+    B -.->|"no cumple reglas"| Q["<b>_rechazados/</b><br/>cuarentena"]
+    PR -->|"PySpark: cubos y estadísticas"| G["<b>gold/</b><br/>cubos agregados"]
+    G -->|"Arrow → Polars"| T["<b>Tablero</b><br/>Plotly + ipywidgets"]
 ```
-Portal datos abiertos (un CSV por mes, codificaciones y nombres de columna variables)
-   │  requests + BeautifulSoup + API CKAN, reintentos (máx. 4) y segunda pasada, validación por archivo
-   ▼
-raw/      CSV tal como los entrega el portal              year=AAAA/month=MM/
-   │  Pandas: codificación, separador, columnas estándar
-   ▼
-bronze/   Parquet UTF-8, 10 columnas estándar             year=AAAA/month=MM/
-   │  PySpark: esquema explícito, proyección, limpieza, broadcast joins con 3 catálogos,
-   │  reglas de calidad, cuarentena, caché del DataFrame reutilizado
-   ▼
-processed/ Parquet snappy, 1 archivo por mes              year=AAAA/month=MM/   (+ _rechazados/)
-   │  tabla de hechos del esquema estrella (dimensiones: localidad, tipo, prioridad)
-   │  PySpark: cubos diario y horario, muestra estratificada, estadísticas con dispersión
-   ▼
-gold/     cubo_dia, cubo_hora, muestra_edad, estadisticas (Parquet)
-   │  Arrow (toPandas) -> Polars
-   ▼
-Tablero Plotly + ipywidgets (9 visualizaciones; filtros de fechas, localidad y tipos)
 
-Orquestación: el mismo pipeline como flujo de Prefect (@task extraer, estandarizar, transformar, cargar, analizar; @flow)
-```
+| Zona | Formato y partición | Qué se hace para llegar a ella |
+|---|---|---|
+| `raw/` | CSV tal como los entrega el portal, `year=AAAA/month=MM/` | Descarga con requests, BeautifulSoup y la API CKAN; reintentos (máx. 4), segunda pasada y validación por archivo |
+| `bronze/` | Parquet UTF-8 con 10 columnas estándar, `year=AAAA/month=MM/` | Pandas: codificación, separador y nombres de columna estándar |
+| `processed/` | Parquet snappy, 1 archivo por mes, `year=AAAA/month=MM/` (+ `_rechazados/`) | PySpark: esquema explícito, proyección, limpieza, broadcast joins con 3 catálogos, reglas de calidad, cuarentena y caché del DataFrame reutilizado. Es la tabla de hechos del esquema estrella (dimensiones: localidad, tipo, prioridad) |
+| `gold/` | `cubo_dia`, `cubo_hora`, `muestra_edad`, `estadisticas` (Parquet) | PySpark: cubos diario y horario, muestra estratificada y estadísticas con dispersión |
+| Tablero | Plotly + ipywidgets | Arrow (`toPandas`) a Polars; 9 visualizaciones con filtros de fechas, localidad y tipos |
+
+**Orquestación:** el mismo pipeline corre como flujo de Prefect (`@task` extraer, estandarizar, transformar, cargar, analizar; `@flow`).
 
 ## Contenido del repositorio
 
